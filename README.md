@@ -24,7 +24,7 @@ I am currently focusing on **Backend Development** and exploring different conce
 
 ## Connect With Me
 
-[LinkedIn](https://www.linkedin.com/in/poojasri-sekar-655a62452/)
+https://www.linkedin.com/in/poojasri-sekar-655a62452/
 
 
 Thanks for visiting my profile!
